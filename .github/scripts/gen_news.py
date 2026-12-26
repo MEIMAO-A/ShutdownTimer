@@ -6,9 +6,10 @@ import os
 import urllib.request
 
 REPOS = [
-    "MEIMAOA/ShutdownTimer",
-    "MEIMAOA/ShutdownTimer-Edu",
-    "MEIMAOA/ShutdownTimer-Custom",
+    "MEIMAO-A/ShutdownTimer",
+    "MEIMAO-A/ShutdownTimer-Edu",
+    "MEIMAO-A/ShutdownTimer-Custom",
+    "MEIMAO-A/FolderGuard",
     "MEIMAOA/SysKit",
     "MEIMAOA/SnakeLauncher",
     "MEIMAOA/SnakeGame",
