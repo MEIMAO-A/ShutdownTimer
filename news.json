@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:42:38Z",
+  "updated_at": "2026-12-26T09:15:49Z",
   "repos": [
     {
       "full_name": "MEIMAO-A/ShutdownTimer",
@@ -11,10 +11,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:13Z",
-      "latest_release_tag": "v2.3.0.3",
-      "latest_release_name": "ShutdownTimer v2.3.0.3 · 增强保护必须启用",
-      "release_notes": "<!-- SHA256: 256d44ef831d8f1b0056530a07927e256c730320ee719e4b7462c82701b180bd -->\n\n## 本版变更（v2.3.0.3）\n\n### 文件夹保护 · 增强保护必须启用\n- **EFS + ACL 增强保护改为必须启用**：不再提供关闭开关，所选文件夹卡片显示「必须启用」\n- **添加受保护文件夹后在后台自动加密**：EFS 加密文件内容 + 收紧 ACL（仅 NTFS），不阻塞界面\n- 以前已添加但未启用增强保护的文件夹，打开「文件夹保护」页时也会在后台自动补做加密\n- 后台加密中 / 已完成会显示在操作提示里；失败会给出错误提示\n- 移除受保护文件夹时仍会先解密并恢复 ACL（保持原有移除流程）\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.3-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.3-win-x64.zip`\n- SHA-256：`256d44ef831d8f1b0056530a07927e256c730320ee719e4b7462c82701b180bd`\n",
-      "released_at": "2026-12-24T12:19:26Z"
+      "latest_release_tag": "v2.3.0.9",
+      "latest_release_name": "ShutdownTimer v2.3.0.9 · 修复 >2GB 大文件加密失败（分块流式 AES-GCM）",
+      "release_notes": "<!-- SHA256: 0944b8e5a8d5ef3e8754a57fa83ef01baa6ea376d2e38592a06186ac076cf474 -->\n\n## 本版变更（v2.3.0.9）\n\n### 修复：>2GB 大文件加密失败\n- 修复「增强保护操作失败：… The file is too long. This operation is currently limited to supporting files less than 2 gigabytes in size.」\n- VaultCrypto 改为 **1 MiB 分块流式 AES-256-GCM**（新格式 `STVLT002`）：不再一次性 ReadAllBytes 整个文件，支持超过 2GB 的大文件\n- 兼容解密之前已用旧格式（`STVLT001`）加密的文件\n- 已验证：2 GiB 大文件加密 / 解密往返成功，错误密钥解密失败，旧格式可解密\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.9-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.9-win-x64.zip`\n- SHA-256：`0944b8e5a8d5ef3e8754a57fa83ef01baa6ea376d2e38592a06186ac076cf474`\n",
+      "released_at": "2026-12-26T06:52:57Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Edu",
@@ -26,10 +26,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Edu",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:35Z",
-      "latest_release_tag": "v1.3.0.3-Edu",
-      "latest_release_name": "ShutdownTimer-Edu v1.3.0.3 · 增强保护必须启用",
-      "release_notes": "<!-- SHA256: 27fa8888214b01b8b4b0f87e9e35656bcf1d03837e6415b943943238983e482f -->\n\n## 本版变更（v1.3.0.3-Edu）\n\n### 文件夹保护 · 增强保护必须启用\n- **EFS + ACL 增强保护改为必须启用**：不再提供关闭开关，所选文件夹卡片显示「必须启用」\n- **添加受保护文件夹后在后台自动加密**：EFS 加密文件内容 + 收紧 ACL（仅 NTFS），不阻塞界面\n- 以前已添加但未启用增强保护的文件夹，打开「文件夹保护」页时也会在后台自动补做加密\n- 后台加密中 / 已完成会显示在操作提示里；失败会给出错误提示\n- 移除受保护文件夹时仍会先解密并恢复 ACL（保持原有移除流程）\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.3-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.3-win-x64.zip`\n- SHA-256：`27fa8888214b01b8b4b0f87e9e35656bcf1d03837e6415b943943238983e482f`\n",
-      "released_at": "2026-12-24T12:24:20Z"
+      "latest_release_tag": "v1.3.0.9-Edu",
+      "latest_release_name": "ShutdownTimer-Edu v1.3.0.9 · 修复 >2GB 大文件加密失败（分块流式 AES-GCM）",
+      "release_notes": "<!-- SHA256: 89accd627da5ba70ddd60df4db847a5152cc41d2ddfbb3ad4fc381139d56a61c -->\n\n## 本版变更（v1.3.0.9-Edu）\n\n### 修复：>2GB 大文件加密失败\n- 修复「增强保护操作失败：… The file is too long. This operation is currently limited to supporting files less than 2 gigabytes in size.」\n- VaultCrypto 改为 **1 MiB 分块流式 AES-256-GCM**（新格式 `STVLT002`）：不再一次性 ReadAllBytes 整个文件，支持超过 2GB 的大文件\n- 兼容解密之前已用旧格式（`STVLT001`）加密的文件\n- 已验证：2 GiB 大文件加密 / 解密往返成功，错误密钥解密失败，旧格式可解密\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.9-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.9-win-x64.zip`\n- SHA-256：`89accd627da5ba70ddd60df4db847a5152cc41d2ddfbb3ad4fc381139d56a61c`\n",
+      "released_at": "2026-12-26T06:58:21Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Custom",
@@ -41,10 +41,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Custom",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:57:03Z",
-      "latest_release_tag": "v1.3.0.2-Custom",
-      "latest_release_name": "ShutdownTimer-Custom v1.3.0.2 · 更新体验改进",
-      "release_notes": "<!-- SHA256: 37307e483e1d7e06efbcd1146bab3ef3bc47ead91fedb4088f9bfac7e22fb8f3 -->\n\n## 本版变更（v1.3.0.2-Custom）\n\n### 更新下载\n- 更新进度新增显示：**百分比、已下载 / 总大小、实时下载速度、剩余时间**\n- 默认下载改用加速网址（默认 `https://gh-proxy.com/`，与 GitHub 原链接拼接）；失败自动回退到备用镜像与 GitHub 原链接\n- 下载失败时弹出「输入加速链接」窗口：\n  - 显示 GitHub 原链接，可一键复制\n  - 输入框可更换加速网址（默认 `https://gh-proxy.com/`），实时显示加速后的链接\n  - 确认后按该链接下载，并记住更换后的加速网址\n\n### 静默更新\n- 新增「静默更新」开关（设置页 / 检查更新页）：启动时在后台自动下载并安装更新\n- 更新程序支持无窗口静默模式；更新完成后新版本**以最小化方式启动**（不弹更新内容窗口）\n- 设置中开启后，启动检查发现新版本时会自动静默更新；静默更新失败则回退为原来的「发现新版本」提示\n\n### 设置\n- 新增「显示用户卡片」开关：可关闭左侧导航栏顶部的头像 / 用户名卡片（图一 16:9 卡片）\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.2-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.2-win-x64.zip`\n- SHA-256：`37307e483e1d7e06efbcd1146bab3ef3bc47ead91fedb4088f9bfac7e22fb8f3`\n",
-      "released_at": "2026-12-24T11:22:22Z"
+      "latest_release_tag": "v1.3.0.9-Custom",
+      "latest_release_name": "ShutdownTimer-Custom v1.3.0.9 · 修复 >2GB 大文件加密失败（分块流式 AES-GCM）",
+      "release_notes": "<!-- SHA256: 3210e1bdf1eb41fd4aaa453a03e7bbf3792a31feb08cff220b170ff3df8009c5 -->\n\n## 本版变更（v1.3.0.9-Custom）\n\n### 修复：>2GB 大文件加密失败\n- 修复「增强保护操作失败：… The file is too long. This operation is currently limited to supporting files less than 2 gigabytes in size.」\n- VaultCrypto 改为 **1 MiB 分块流式 AES-256-GCM**（新格式 `STVLT002`）：不再一次性 ReadAllBytes 整个文件，支持超过 2GB 的大文件\n- 兼容解密之前已用旧格式（`STVLT001`）加密的文件\n- 已验证：2 GiB 大文件加密 / 解密往返成功，错误密钥解密失败，旧格式可解密\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.9-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.9-win-x64.zip`\n- SHA-256：`3210e1bdf1eb41fd4aaa453a03e7bbf3792a31feb08cff220b170ff3df8009c5`\n",
+      "released_at": "2026-12-26T07:03:53Z"
     },
     {
       "full_name": "MEIMAO-A/FolderGuard",
