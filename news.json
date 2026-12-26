@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:11:50Z",
+  "updated_at": "2026-12-26T13:39:56Z",
   "repos": [
     {
       "full_name": "MEIMAO-A/ShutdownTimer",
@@ -11,10 +11,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:13Z",
-      "latest_release_tag": "v2.3.0.17",
-      "latest_release_name": "ShutdownTimer v2.3.0.17 · 摄像头定时抓拍 + 逻辑测试(36项)/CI + install.ps1/uninstall.ps1 安装脚本",
-      "release_notes": "<!-- SHA256: 0b8ab399f9853ec4daeccfe63a1a123978830078df4780b18e5a8f3728a3888a -->\n\n## 本版变更（v2.3.0.17）\n\n### 摄像头 · 定时抓拍\n- 摄像头页新增「定时抓拍」卡片：**间隔（秒）5–3600**（默认 30）+ 开关\n- 预览时按间隔把当前帧保存为 PNG（`图片\\ShutdownTimer\\Camera_yyyyMMdd_HHmmss_fff.png`）\n- 停止预览会自动关闭定时抓拍\n\n### 工程化\n- 新增 **Tests/LogicTests**（纯逻辑测试，无测试框架依赖，36 项全部通过）：\n  - `ShutdownTimeUtil`：解析 / 格式化 / 星期 / 单次 `@` 标记 / 匹配 / 下次触发\n  - `VaultCrypto`：PBKDF2 派生、AES-GCM 加解密往返、进度回调、错误密钥、恢复码 Wrap/Unwrap\n- GitHub Actions CI 增加「Run logic tests」步骤\n- 新增 **install.ps1 / uninstall.ps1**：\n  - 当前用户安装到 `%LOCALAPPDATA%\\Programs\\ShutdownTimer`（无需管理员）\n  - 桌面 / 开始菜单快捷方式 + 卸载注册项（「应用和功能」里可卸载）\n  - uninstall.ps1 停止程序并清理快捷方式 / 注册表 / 安装目录\n- README 补充安装、测试、定时抓拍说明\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.17-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」安装到当前用户目录）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.17-win-x64.zip`\n- SHA-256：`0b8ab399f9853ec4daeccfe63a1a123978830078df4780b18e5a8f3728a3888a`\n",
-      "released_at": "2026-12-26T12:51:41Z"
+      "latest_release_tag": "v2.3.0.18",
+      "latest_release_name": "ShutdownTimer v2.3.0.18 · 更新失败自动回滚（启动失败/崩溃）+ 更新历史记录",
+      "release_notes": "<!-- SHA256: 5132f08de782defc195ce6bbdff650e2220d59f07eaedf21ea0da2ac42c3534b -->\n\n## 本版变更（v2.3.0.18）\n\n### 更新失败回滚（增强）\n- 启动新版本失败 → 自动回滚旧文件并记录\n- 启动后 6 秒自检：新版本以非 0 退出码立即退出（崩溃）→ **自动回滚旧文件并重新启动旧版本**\n- 更新器异常 → 自动回滚\n- 失败 / 回滚写入应用目录 `update-history.log`\n\n### 更新历史\n- 更新页「检查更新」旁新增 **「更新历史」** 按钮：显示最近 100 行 `update-history.log`（时间 / 成功·失败 / 版本 / 说明）\n- 更新器每次成功、失败、回滚都会往 `update-history.log` 追加一行\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.18-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.18-win-x64.zip`\n- SHA-256：`5132f08de782defc195ce6bbdff650e2220d59f07eaedf21ea0da2ac42c3534b`\n",
+      "released_at": "2026-12-26T13:18:57Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Edu",
@@ -26,10 +26,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Edu",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:35Z",
-      "latest_release_tag": "v1.3.0.17-Edu",
-      "latest_release_name": "ShutdownTimer-Edu v1.3.0.17 · 摄像头定时抓拍 + 逻辑测试(36项)/CI + install.ps1/uninstall.ps1 安装脚本",
-      "release_notes": "<!-- SHA256: bde263cc6aad61b05a1f6a2e2fd30e39446cd1e44b0ee329010ab5bcdaac2da4 -->\n\n## 本版变更（v1.3.0.17-Edu）\n\n### 摄像头 · 定时抓拍\n- 摄像头页新增「定时抓拍」卡片：**间隔（秒）5–3600**（默认 30）+ 开关\n- 预览时按间隔把当前帧保存为 PNG（`图片\\ShutdownTimer\\Camera_yyyyMMdd_HHmmss_fff.png`）\n- 停止预览会自动关闭定时抓拍\n\n### 工程化\n- 新增 **Tests/LogicTests**（纯逻辑测试，无测试框架依赖，36 项全部通过）：\n  - `ShutdownTimeUtil`：解析 / 格式化 / 星期 / 单次 `@` 标记 / 匹配 / 下次触发\n  - `VaultCrypto`：PBKDF2 派生、AES-GCM 加解密往返、进度回调、错误密钥、恢复码 Wrap/Unwrap\n- GitHub Actions CI 增加「Run logic tests」步骤\n- 新增 **install.ps1 / uninstall.ps1**：\n  - 当前用户安装到 `%LOCALAPPDATA%\\Programs\\ShutdownTimer`（无需管理员）\n  - 桌面 / 开始菜单快捷方式 + 卸载注册项（「应用和功能」里可卸载）\n  - uninstall.ps1 停止程序并清理快捷方式 / 注册表 / 安装目录\n- README 补充安装、测试、定时抓拍说明\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.17-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」安装到当前用户目录）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.17-win-x64.zip`\n- SHA-256：`bde263cc6aad61b05a1f6a2e2fd30e39446cd1e44b0ee329010ab5bcdaac2da4`\n",
-      "released_at": "2026-12-26T12:56:51Z"
+      "latest_release_tag": "v1.3.0.18-Edu",
+      "latest_release_name": "ShutdownTimer-Edu v1.3.0.18 · 更新失败自动回滚（启动失败/崩溃）+ 更新历史记录",
+      "release_notes": "<!-- SHA256: 06b64eb9b04df3665747588d745c524e7d9c8d7169606b11c802a9a2a25b68ba -->\n\n## 本版变更（v1.3.0.18-Edu）\n\n### 更新失败回滚（增强）\n- 启动新版本失败 → 自动回滚旧文件并记录\n- 启动后 6 秒自检：新版本以非 0 退出码立即退出（崩溃）→ **自动回滚旧文件并重新启动旧版本**\n- 更新器异常 → 自动回滚\n- 失败 / 回滚写入应用目录 `update-history.log`\n\n### 更新历史\n- 更新页「检查更新」旁新增 **「更新历史」** 按钮：显示最近 100 行 `update-history.log`（时间 / 成功·失败 / 版本 / 说明）\n- 更新器每次成功、失败、回滚都会往 `update-history.log` 追加一行\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.18-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.18-win-x64.zip`\n- SHA-256：`06b64eb9b04df3665747588d745c524e7d9c8d7169606b11c802a9a2a25b68ba`\n",
+      "released_at": "2026-12-26T13:24:28Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Custom",
@@ -41,10 +41,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Custom",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:57:03Z",
-      "latest_release_tag": "v1.3.0.17-Custom",
-      "latest_release_name": "ShutdownTimer-Custom v1.3.0.17 · 摄像头定时抓拍 + 逻辑测试(36项)/CI + install.ps1/uninstall.ps1 安装脚本",
-      "release_notes": "<!-- SHA256: 1f1098717eca336ddffb43ad74ad47c4e989d2c7d8f3bfdc42feb9cda37319ed -->\n\n## 本版变更（v1.3.0.17-Custom）\n\n### 摄像头 · 定时抓拍\n- 摄像头页新增「定时抓拍」卡片：**间隔（秒）5–3600**（默认 30）+ 开关\n- 预览时按间隔把当前帧保存为 PNG（`图片\\ShutdownTimer\\Camera_yyyyMMdd_HHmmss_fff.png`）\n- 停止预览会自动关闭定时抓拍\n\n### 工程化\n- 新增 **Tests/LogicTests**（纯逻辑测试，无测试框架依赖，36 项全部通过）：\n  - `ShutdownTimeUtil`：解析 / 格式化 / 星期 / 单次 `@` 标记 / 匹配 / 下次触发\n  - `VaultCrypto`：PBKDF2 派生、AES-GCM 加解密往返、进度回调、错误密钥、恢复码 Wrap/Unwrap\n- GitHub Actions CI 增加「Run logic tests」步骤\n- 新增 **install.ps1 / uninstall.ps1**：\n  - 当前用户安装到 `%LOCALAPPDATA%\\Programs\\ShutdownTimer`（无需管理员）\n  - 桌面 / 开始菜单快捷方式 + 卸载注册项（「应用和功能」里可卸载）\n  - uninstall.ps1 停止程序并清理快捷方式 / 注册表 / 安装目录\n- README 补充安装、测试、定时抓拍说明\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.17-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」安装到当前用户目录）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.17-win-x64.zip`\n- SHA-256：`1f1098717eca336ddffb43ad74ad47c4e989d2c7d8f3bfdc42feb9cda37319ed`\n",
-      "released_at": "2026-12-26T13:01:49Z"
+      "latest_release_tag": "v1.3.0.18-Custom",
+      "latest_release_name": "ShutdownTimer-Custom v1.3.0.18 · 更新失败自动回滚（启动失败/崩溃）+ 更新历史记录",
+      "release_notes": "<!-- SHA256: a7d4103dd80e0ef87c5e9165aaaa2050d7a41073bfc938e22d66e9eeaaf2de29 -->\n\n## 本版变更（v1.3.0.18-Custom）\n\n### 更新失败回滚（增强）\n- 启动新版本失败 → 自动回滚旧文件并记录\n- 启动后 6 秒自检：新版本以非 0 退出码立即退出（崩溃）→ **自动回滚旧文件并重新启动旧版本**\n- 更新器异常 → 自动回滚\n- 失败 / 回滚写入应用目录 `update-history.log`\n\n### 更新历史\n- 更新页「检查更新」旁新增 **「更新历史」** 按钮：显示最近 100 行 `update-history.log`（时间 / 成功·失败 / 版本 / 说明）\n- 更新器每次成功、失败、回滚都会往 `update-history.log` 追加一行\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.18-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.18-win-x64.zip`\n- SHA-256：`a7d4103dd80e0ef87c5e9165aaaa2050d7a41073bfc938e22d66e9eeaaf2de29`\n",
+      "released_at": "2026-12-26T13:29:19Z"
     },
     {
       "full_name": "MEIMAO-A/FolderGuard",
