@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:31:49Z",
+  "updated_at": "2026-12-26T09:53:10Z",
   "repos": [
     {
       "full_name": "MEIMAO-A/ShutdownTimer",
@@ -11,10 +11,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:13Z",
-      "latest_release_tag": "v2.3.0.9",
-      "latest_release_name": "ShutdownTimer v2.3.0.9 · 修复 >2GB 大文件加密失败（分块流式 AES-GCM）",
-      "release_notes": "<!-- SHA256: 0944b8e5a8d5ef3e8754a57fa83ef01baa6ea376d2e38592a06186ac076cf474 -->\n\n## 本版变更（v2.3.0.9）\n\n### 修复：>2GB 大文件加密失败\n- 修复「增强保护操作失败：… The file is too long. This operation is currently limited to supporting files less than 2 gigabytes in size.」\n- VaultCrypto 改为 **1 MiB 分块流式 AES-256-GCM**（新格式 `STVLT002`）：不再一次性 ReadAllBytes 整个文件，支持超过 2GB 的大文件\n- 兼容解密之前已用旧格式（`STVLT001`）加密的文件\n- 已验证：2 GiB 大文件加密 / 解密往返成功，错误密钥解密失败，旧格式可解密\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.9-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.9-win-x64.zip`\n- SHA-256：`0944b8e5a8d5ef3e8754a57fa83ef01baa6ea376d2e38592a06186ac076cf474`\n",
-      "released_at": "2026-12-26T06:52:57Z"
+      "latest_release_tag": "v2.3.0.11",
+      "latest_release_name": "ShutdownTimer v2.3.0.11 · 切回 MEIMAO-A + 安全增强（倒计时/尝试限制/审计） + 配置备份 + 托盘 + 摄像头快照",
+      "release_notes": "<!-- SHA256: a86bc846d60efd0e0bd445280671185240c27c802b70768ad7f34771c2d31be4 -->\n\n## 本版变更（v2.3.0.11）\n\n### 仓库切回 MEIMAO-A\n- 更新源、主页资讯、关于/条款、news.json 全部切回 **MEIMAO-A**（本版起只上传 MEIMAO-A）\n\n### 文件夹保护增强\n- **解锁倒计时**：解锁后显示自动重新锁定倒计时；重新锁定的分钟数可在页面设置（1–240，默认 10）\n- **密码尝试限制**：连续输错 5 次 → 锁定 30 秒后才能再试\n- **审计日志**：记录解锁 / 验证失败 / 重新锁定 / 加密完成或失败；「查看审计日志」可看最近 200 行\n- **托盘快捷菜单**：文件夹保护、重新锁定文件夹、立即关机\n\n### 设置备份与诊断\n- 设置页新增「导出设置」「导入设置」（JSON 文件）\n- 「导出诊断日志」→ 桌面生成 zip（folder-guard.log、audit.log、崩溃日志、配置）\n- 开启「静默更新」时自动勾选开机自启动\n\n### 摄像头\n- 预览时「保存快照」→ 保存到 图片\\ShutdownTimer\\Camera_时间.png，并发 Windows 通知\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.11-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.11-win-x64.zip`\n- SHA-256：`a86bc846d60efd0e0bd445280671185240c27c802b70768ad7f34771c2d31be4`\n",
+      "released_at": "2026-12-26T09:35:36Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Edu",
@@ -26,10 +26,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Edu",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:35Z",
-      "latest_release_tag": "v1.3.0.9-Edu",
-      "latest_release_name": "ShutdownTimer-Edu v1.3.0.9 · 修复 >2GB 大文件加密失败（分块流式 AES-GCM）",
-      "release_notes": "<!-- SHA256: 89accd627da5ba70ddd60df4db847a5152cc41d2ddfbb3ad4fc381139d56a61c -->\n\n## 本版变更（v1.3.0.9-Edu）\n\n### 修复：>2GB 大文件加密失败\n- 修复「增强保护操作失败：… The file is too long. This operation is currently limited to supporting files less than 2 gigabytes in size.」\n- VaultCrypto 改为 **1 MiB 分块流式 AES-256-GCM**（新格式 `STVLT002`）：不再一次性 ReadAllBytes 整个文件，支持超过 2GB 的大文件\n- 兼容解密之前已用旧格式（`STVLT001`）加密的文件\n- 已验证：2 GiB 大文件加密 / 解密往返成功，错误密钥解密失败，旧格式可解密\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.9-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.9-win-x64.zip`\n- SHA-256：`89accd627da5ba70ddd60df4db847a5152cc41d2ddfbb3ad4fc381139d56a61c`\n",
-      "released_at": "2026-12-26T06:58:21Z"
+      "latest_release_tag": "v1.3.0.11-Edu",
+      "latest_release_name": "ShutdownTimer-Edu v1.3.0.11 · 切回 MEIMAO-A + 安全增强（倒计时/尝试限制/审计） + 配置备份 + 托盘 + 摄像头快照",
+      "release_notes": "<!-- SHA256: d1bfa341b3864a6df048802820885fba216945ba954fc1687b6b71391460fb59 -->\n\n## 本版变更（v1.3.0.11-Edu）\n\n### 仓库切回 MEIMAO-A\n- 更新源、主页资讯、关于/条款、news.json 全部切回 **MEIMAO-A**（本版起只上传 MEIMAO-A）\n\n### 文件夹保护增强\n- **解锁倒计时**：解锁后显示自动重新锁定倒计时；重新锁定的分钟数可在页面设置（1–240，默认 10）\n- **密码尝试限制**：连续输错 5 次 → 锁定 30 秒后才能再试\n- **审计日志**：记录解锁 / 验证失败 / 重新锁定 / 加密完成或失败；「查看审计日志」可看最近 200 行\n- **托盘快捷菜单**：文件夹保护、重新锁定文件夹、立即关机\n\n### 设置备份与诊断\n- 设置页新增「导出设置」「导入设置」（JSON 文件）\n- 「导出诊断日志」→ 桌面生成 zip（folder-guard.log、audit.log、崩溃日志、配置）\n- 开启「静默更新」时自动勾选开机自启动\n\n### 摄像头\n- 预览时「保存快照」→ 保存到 图片\\ShutdownTimer\\Camera_时间.png，并发 Windows 通知\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.11-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.11-win-x64.zip`\n- SHA-256：`d1bfa341b3864a6df048802820885fba216945ba954fc1687b6b71391460fb59`\n",
+      "released_at": "2026-12-26T09:41:14Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Custom",
@@ -41,10 +41,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Custom",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:57:03Z",
-      "latest_release_tag": "v1.3.0.9-Custom",
-      "latest_release_name": "ShutdownTimer-Custom v1.3.0.9 · 修复 >2GB 大文件加密失败（分块流式 AES-GCM）",
-      "release_notes": "<!-- SHA256: 3210e1bdf1eb41fd4aaa453a03e7bbf3792a31feb08cff220b170ff3df8009c5 -->\n\n## 本版变更（v1.3.0.9-Custom）\n\n### 修复：>2GB 大文件加密失败\n- 修复「增强保护操作失败：… The file is too long. This operation is currently limited to supporting files less than 2 gigabytes in size.」\n- VaultCrypto 改为 **1 MiB 分块流式 AES-256-GCM**（新格式 `STVLT002`）：不再一次性 ReadAllBytes 整个文件，支持超过 2GB 的大文件\n- 兼容解密之前已用旧格式（`STVLT001`）加密的文件\n- 已验证：2 GiB 大文件加密 / 解密往返成功，错误密钥解密失败，旧格式可解密\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.9-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.9-win-x64.zip`\n- SHA-256：`3210e1bdf1eb41fd4aaa453a03e7bbf3792a31feb08cff220b170ff3df8009c5`\n",
-      "released_at": "2026-12-26T07:03:53Z"
+      "latest_release_tag": "v1.3.0.11-Custom",
+      "latest_release_name": "ShutdownTimer-Custom v1.3.0.11 · 切回 MEIMAO-A + 安全增强（倒计时/尝试限制/审计） + 配置备份 + 托盘 + 摄像头快照",
+      "release_notes": "<!-- SHA256: 77e485a9f8c16844e63ab27242d64b7dc2caabce9675418782b9cf09d9452003 -->\n\n## 本版变更（v1.3.0.11-Custom）\n\n### 仓库切回 MEIMAO-A\n- 更新源、主页资讯、关于/条款、news.json 全部切回 **MEIMAO-A**（本版起只上传 MEIMAO-A）\n\n### 文件夹保护增强\n- **解锁倒计时**：解锁后显示自动重新锁定倒计时；重新锁定的分钟数可在页面设置（1–240，默认 10）\n- **密码尝试限制**：连续输错 5 次 → 锁定 30 秒后才能再试\n- **审计日志**：记录解锁 / 验证失败 / 重新锁定 / 加密完成或失败；「查看审计日志」可看最近 200 行\n- **托盘快捷菜单**：文件夹保护、重新锁定文件夹、立即关机\n\n### 设置备份与诊断\n- 设置页新增「导出设置」「导入设置」（JSON 文件）\n- 「导出诊断日志」→ 桌面生成 zip（folder-guard.log、audit.log、崩溃日志、配置）\n- 开启「静默更新」时自动勾选开机自启动\n\n### 摄像头\n- 预览时「保存快照」→ 保存到 图片\\ShutdownTimer\\Camera_时间.png，并发 Windows 通知\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.11-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.11-win-x64.zip`\n- SHA-256：`77e485a9f8c16844e63ab27242d64b7dc2caabce9675418782b9cf09d9452003`\n",
+      "released_at": "2026-12-26T09:46:49Z"
     },
     {
       "full_name": "MEIMAO-A/FolderGuard",
