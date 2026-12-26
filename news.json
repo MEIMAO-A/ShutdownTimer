@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:21:56Z",
+  "updated_at": "2026-12-26T12:35:03Z",
   "repos": [
     {
       "full_name": "MEIMAO-A/ShutdownTimer",
@@ -11,10 +11,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:13Z",
-      "latest_release_tag": "v2.3.0.12",
-      "latest_release_name": "ShutdownTimer v2.3.0.12 · 定时增强：单次执行 / 工作日周末快捷 / 快捷模板 + 全局快捷键 + CI",
-      "release_notes": "<!-- SHA256: 610c9e8234e057a18fc1160527a2404da2abee5447488433da797cf44855c47b -->\n\n## 本版变更（v2.3.0.12）\n\n### 定时增强\n- **单次执行**：添加 / 编辑对话框新增「仅执行一次（触发后自动停用）」，触发后该条目自动停用（存储用 `@` 前缀）；卡片显示「单次」\n- 对话框新增 **工作日 / 周末** 快捷选择按钮\n- 「定时关机」页新增 **快捷模板**：工作日 22:00 关机 / 周末 23:00 关机 / 每天 23:00 关机 一键添加\n\n### 全局快捷键\n- 新增 **Ctrl+Alt+L**：立即重新锁定文件夹（已解锁时加密并重新锁定；未解锁时清除窗口解锁状态）\n\n### 工程化\n- 新增 **GitHub Actions CI**（`.github/workflows/build.yml`）：push main 自动编译（三仓库均已添加）\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.12-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.12-win-x64.zip`\n- SHA-256：`610c9e8234e057a18fc1160527a2404da2abee5447488433da797cf44855c47b`\n",
-      "released_at": "2026-12-26T10:02:31Z"
+      "latest_release_tag": "v2.3.0.16",
+      "latest_release_name": "ShutdownTimer v2.3.0.16 · 文件夹保护改为实验性功能 + 新增关闭保护并解密全部 + 输入密码后立即进入管理页显示进度",
+      "release_notes": "<!-- SHA256: 01a329e71670622c210d44180ec951707a3cd91cdb585f6f46c8e0a489837c47 -->\n\n## 本版变更（v2.3.0.16）\n\n### 文件夹保护改为实验性功能\n- 文件夹保护（EFS + ACL + 密码派生加密）标记为「实验性功能」，需要访问密码才能使用；页面顶部显示提示\n- 新增 **「关闭保护并解密全部」** 按钮（解锁访问后可用）：\n  - 解锁 ACL → 解密所有受保护文件夹的内容 → 解除 EFS 加密 → 恢复默认权限 → 清空受保护列表（保留访问密码）\n  - 实验性功能出问题时，一键恢复原状\n\n### 修复：输入密码后界面像是「无法解锁」\n- 原因：验证通过后要等 1–2 分钟解密全部文件才切换界面，期间没有任何反馈\n- 现在验证通过后**立即进入管理界面并显示进度条**（正在解密并解锁访问，请稍候…），并防止重复触发\n- 大文件夹首次解密仍需要时间（进度条逐文件显示）\n\n### 同时包含 2.3.0.14 / 2.3.0.15 的修复\n- 解锁/加密时个别文件夹或文件 ACL 失败（icacls 退出码 5 / Access denied）不再整体失败：跳过并列出，可「以管理员身份修复」\n- 管理员重置后会把所有者设回当前用户\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.16-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.16-win-x64.zip`\n- SHA-256：`01a329e71670622c210d44180ec951707a3cd91cdb585f6f46c8e0a489837c47`\n",
+      "released_at": "2026-12-26T11:55:54Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Edu",
@@ -26,10 +26,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Edu",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:35Z",
-      "latest_release_tag": "v1.3.0.12-Edu",
-      "latest_release_name": "ShutdownTimer-Edu v1.3.0.12 · 定时增强：单次执行 / 工作日周末快捷 / 快捷模板 + 全局快捷键 + CI",
-      "release_notes": "<!-- SHA256: 3d3cdb5ad277def5df9cfee807269502e354e09cd1dde271ee35fcc7b3305610 -->\n\n## 本版变更（v1.3.0.12-Edu）\n\n### 定时增强\n- **单次执行**：添加 / 编辑对话框新增「仅执行一次（触发后自动停用）」，触发后该条目自动停用（存储用 `@` 前缀）；卡片显示「单次」\n- 对话框新增 **工作日 / 周末** 快捷选择按钮\n- 「定时关机」页新增 **快捷模板**：工作日 22:00 关机 / 周末 23:00 关机 / 每天 23:00 关机 一键添加\n\n### 全局快捷键\n- 新增 **Ctrl+Alt+L**：立即重新锁定文件夹（已解锁时加密并重新锁定；未解锁时清除窗口解锁状态）\n\n### 工程化\n- 新增 **GitHub Actions CI**（`.github/workflows/build.yml`）：push main 自动编译（三仓库均已添加）\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.12-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.12-win-x64.zip`\n- SHA-256：`3d3cdb5ad277def5df9cfee807269502e354e09cd1dde271ee35fcc7b3305610`\n",
-      "released_at": "2026-12-26T10:08:18Z"
+      "latest_release_tag": "v1.3.0.16-Edu",
+      "latest_release_name": "ShutdownTimer-Edu v1.3.0.16 · 文件夹保护改为实验性功能 + 新增关闭保护并解密全部 + 输入密码后立即进入管理页显示进度",
+      "release_notes": "<!-- SHA256: 729805b84abd48d1d6d8149a46d3a3856844addbad9436d0c4c9cffb18ac9bc0 -->\n\n## 本版变更（v1.3.0.16-Edu）\n\n### 文件夹保护改为实验性功能\n- 文件夹保护（EFS + ACL + 密码派生加密）标记为「实验性功能」，需要访问密码才能使用；页面顶部显示提示\n- 新增 **「关闭保护并解密全部」** 按钮（解锁访问后可用）：\n  - 解锁 ACL → 解密所有受保护文件夹的内容 → 解除 EFS 加密 → 恢复默认权限 → 清空受保护列表（保留访问密码）\n  - 实验性功能出问题时，一键恢复原状\n\n### 修复：输入密码后界面像是「无法解锁」\n- 原因：验证通过后要等 1–2 分钟解密全部文件才切换界面，期间没有任何反馈\n- 现在验证通过后**立即进入管理界面并显示进度条**（正在解密并解锁访问，请稍候…），并防止重复触发\n- 大文件夹首次解密仍需要时间（进度条逐文件显示）\n\n### 同时包含 2.3.0.14 / 2.3.0.15 的修复\n- 解锁/加密时个别文件夹或文件 ACL 失败（icacls 退出码 5 / Access denied）不再整体失败：跳过并列出，可「以管理员身份修复」\n- 管理员重置后会把所有者设回当前用户\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.16-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.16-win-x64.zip`\n- SHA-256：`729805b84abd48d1d6d8149a46d3a3856844addbad9436d0c4c9cffb18ac9bc0`\n",
+      "released_at": "2026-12-26T12:04:12Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Custom",
@@ -41,10 +41,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Custom",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:57:03Z",
-      "latest_release_tag": "v1.3.0.12-Custom",
-      "latest_release_name": "ShutdownTimer-Custom v1.3.0.12 · 定时增强：单次执行 / 工作日周末快捷 / 快捷模板 + 全局快捷键 + CI",
-      "release_notes": "<!-- SHA256: a75a6b0dff38edddcb3d2c47a5dc48b9d06acc70503fe74292460a8b2555bd7f -->\n\n## 本版变更（v1.3.0.12-Custom）\n\n### 定时增强\n- **单次执行**：添加 / 编辑对话框新增「仅执行一次（触发后自动停用）」，触发后该条目自动停用（存储用 `@` 前缀）；卡片显示「单次」\n- 对话框新增 **工作日 / 周末** 快捷选择按钮\n- 「定时关机」页新增 **快捷模板**：工作日 22:00 关机 / 周末 23:00 关机 / 每天 23:00 关机 一键添加\n\n### 全局快捷键\n- 新增 **Ctrl+Alt+L**：立即重新锁定文件夹（已解锁时加密并重新锁定；未解锁时清除窗口解锁状态）\n\n### 工程化\n- 新增 **GitHub Actions CI**（`.github/workflows/build.yml`）：push main 自动编译（三仓库均已添加）\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.12-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.12-win-x64.zip`\n- SHA-256：`a75a6b0dff38edddcb3d2c47a5dc48b9d06acc70503fe74292460a8b2555bd7f`\n",
-      "released_at": "2026-12-26T10:13:36Z"
+      "latest_release_tag": "v1.3.0.16-Custom",
+      "latest_release_name": "ShutdownTimer-Custom v1.3.0.16 · 文件夹保护改为实验性功能 + 新增关闭保护并解密全部 + 输入密码后立即进入管理页显示进度",
+      "release_notes": "<!-- SHA256: d782209ed6e293fa9e9a7e87cc7701283be35bd095d97b00723f6ba239d32d98 -->\n\n## 本版变更（v1.3.0.16-Custom）\n\n### 文件夹保护改为实验性功能\n- 文件夹保护（EFS + ACL + 密码派生加密）标记为「实验性功能」，需要访问密码才能使用；页面顶部显示提示\n- 新增 **「关闭保护并解密全部」** 按钮（解锁访问后可用）：\n  - 解锁 ACL → 解密所有受保护文件夹的内容 → 解除 EFS 加密 → 恢复默认权限 → 清空受保护列表（保留访问密码）\n  - 实验性功能出问题时，一键恢复原状\n\n### 修复：输入密码后界面像是「无法解锁」\n- 原因：验证通过后要等 1–2 分钟解密全部文件才切换界面，期间没有任何反馈\n- 现在验证通过后**立即进入管理界面并显示进度条**（正在解密并解锁访问，请稍候…），并防止重复触发\n- 大文件夹首次解密仍需要时间（进度条逐文件显示）\n\n### 同时包含 2.3.0.14 / 2.3.0.15 的修复\n- 解锁/加密时个别文件夹或文件 ACL 失败（icacls 退出码 5 / Access denied）不再整体失败：跳过并列出，可「以管理员身份修复」\n- 管理员重置后会把所有者设回当前用户\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.16-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.16-win-x64.zip`\n- SHA-256：`d782209ed6e293fa9e9a7e87cc7701283be35bd095d97b00723f6ba239d32d98`\n",
+      "released_at": "2026-12-26T12:16:00Z"
     },
     {
       "full_name": "MEIMAO-A/FolderGuard",
