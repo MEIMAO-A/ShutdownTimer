@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:26:54Z",
+  "updated_at": "2026-12-27T09:40:08Z",
   "repos": [
     {
       "full_name": "MEIMAO-A/ShutdownTimer",
@@ -11,10 +11,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:13Z",
-      "latest_release_tag": "v2.3.0.22",
-      "latest_release_name": "ShutdownTimer v2.3.0.22 · 条件触发：空闲自动关机",
-      "release_notes": "<!-- SHA256: f68964c2de5bdde4e6535536da08efc1c182487977506616168a5a03e2dbf336 -->\n\n## 本版变更（v2.3.0.22）\n\n### 条件触发 · 空闲自动关机\n- 「自动化」页新增 **条件触发** 卡片：**空闲超过 N 分钟后自动关机**（0 = 关闭，最大 1440 分钟）\n- 空闲时长用 `GetLastInputInfo`（鼠标 / 键盘最后输入时间）计算\n- `ShutdownScheduler.Tick` 每次检查：空闲达到阈值 → 发通知「已空闲 N 分钟，即将自动关机。」→ 执行关机（同一分钟只触发一次）\n- `AppConfig` 新增 `IdleShutdownMinutes`\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.22-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.22-win-x64.zip`\n- SHA-256：`f68964c2de5bdde4e6535536da08efc1c182487977506616168a5a03e2dbf336`\n",
-      "released_at": "2026-12-27T03:08:04Z"
+      "latest_release_tag": "v2.3.0.23",
+      "latest_release_name": "ShutdownTimer v2.3.0.23 · 清理计划：每天定时清理临时文件 + 中英双语更新说明",
+      "release_notes": "<!-- SHA256: f67824b052d137528c13a54ee32904cc291b91003cb8cbb485d93d7acc745dc4 -->\n\n## 本版变更（v2.3.0.23）\n\n### 清理计划\n- 「清理优化」页新增「清理计划」卡片：24 小时制 TimePicker + 开关「每天定时清理临时文件」\n- 到点自动执行临时文件清理（%TEMP% + Windows\\Temp），完成后发通知「已清理 N 个临时文件，释放 X」\n- 用 `CleanupLastRun`（yyyy-MM-dd）保证每天只自动跑一次；程序运行期间生效\n- `AppConfig` 新增 `CleanupScheduleEnabled` / `CleanupHour` / `CleanupMinute` / `CleanupLastRun`\n\n### English\n- New **Cleanup schedule** card on the Cleanup page: pick a daily time and turn it on to clean temp files automatically while the app is running (once per day), with a completion notification.\n\n## 安装 / Install\n\n下载并解压 `ShutdownTimer-v2.3.0.23-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\nUnzip `ShutdownTimer-v2.3.0.23-win-x64.zip` and run `ShutdownTimer.exe` (or right-click `install.ps1` → Run with PowerShell). Self-contained win-x64 build with `Updater\\\\ShutdownTimer.Updater.exe`.\n\n- 文件 / File：`ShutdownTimer-v2.3.0.23-win-x64.zip`\n- SHA-256：`f67824b052d137528c13a54ee32904cc291b91003cb8cbb485d93d7acc745dc4`\n",
+      "released_at": "2026-12-27T03:35:24Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Edu",
