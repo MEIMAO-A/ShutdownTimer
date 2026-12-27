@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:01:23Z",
+  "updated_at": "2026-12-27T03:26:54Z",
   "repos": [
     {
       "full_name": "MEIMAO-A/ShutdownTimer",
@@ -11,10 +11,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:13Z",
-      "latest_release_tag": "v2.3.0.21",
-      "latest_release_name": "ShutdownTimer v2.3.0.21 · 更新下载控制：暂停/继续、限速、断点续传",
-      "release_notes": "<!-- SHA256: 3bf085487d118ed131ffbe1fce8775017cd672ffae76fe2bacc01b6c6f33f0cd -->\n\n## 本版变更（v2.3.0.21）\n\n### 更新下载控制：暂停 / 继续 / 限速 / 断点续传\n- 下载更新时出现控制条：**「暂停 / 继续」按钮** + **「限速（KB/s，0=不限）」** NumberBox\n- 暂停：读取循环停在 `_pauseGate`（不消耗带宽，可被取消）\n- 限速：按「累计字节应耗时 vs 已耗时」比较做延迟（0 = 不限速）\n- 断点续传：下载临时文件改为固定的 `%TEMP%\\ShutdownTimerUpdate\\update_partial.zip`（另有 `.size` 记录期望大小）\n  - 失败后不再删除已下载的部分文件\n  - 下次对同一文件请求带 `Range: bytes=N-`：服务器回 206 就接着写；回 200 则从头开始\n  - 下载完校验总大小；哈希校验失败仍会删掉文件重新下载\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.21-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.21-win-x64.zip`\n- SHA-256：`3bf085487d118ed131ffbe1fce8775017cd672ffae76fe2bacc01b6c6f33f0cd`\n",
-      "released_at": "2026-12-27T02:41:10Z"
+      "latest_release_tag": "v2.3.0.22",
+      "latest_release_name": "ShutdownTimer v2.3.0.22 · 条件触发：空闲自动关机",
+      "release_notes": "<!-- SHA256: f68964c2de5bdde4e6535536da08efc1c182487977506616168a5a03e2dbf336 -->\n\n## 本版变更（v2.3.0.22）\n\n### 条件触发 · 空闲自动关机\n- 「自动化」页新增 **条件触发** 卡片：**空闲超过 N 分钟后自动关机**（0 = 关闭，最大 1440 分钟）\n- 空闲时长用 `GetLastInputInfo`（鼠标 / 键盘最后输入时间）计算\n- `ShutdownScheduler.Tick` 每次检查：空闲达到阈值 → 发通知「已空闲 N 分钟，即将自动关机。」→ 执行关机（同一分钟只触发一次）\n- `AppConfig` 新增 `IdleShutdownMinutes`\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.22-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.22-win-x64.zip`\n- SHA-256：`f68964c2de5bdde4e6535536da08efc1c182487977506616168a5a03e2dbf336`\n",
+      "released_at": "2026-12-27T03:08:04Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Edu",
@@ -26,10 +26,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Edu",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:35Z",
-      "latest_release_tag": "v1.3.0.21-Edu",
-      "latest_release_name": "ShutdownTimer-Edu v1.3.0.21 · 更新下载控制：暂停/继续、限速、断点续传",
-      "release_notes": "<!-- SHA256: 945a1ea2d317bbb791db15c47484d3652cc5cc4184f0478990d67c4d00e43625 -->\n\n## 本版变更（v1.3.0.21-Edu）\n\n### 更新下载控制：暂停 / 继续 / 限速 / 断点续传\n- 下载更新时出现控制条：**「暂停 / 继续」按钮** + **「限速（KB/s，0=不限）」** NumberBox\n- 暂停：读取循环停在 `_pauseGate`（不消耗带宽，可被取消）\n- 限速：按「累计字节应耗时 vs 已耗时」比较做延迟（0 = 不限速）\n- 断点续传：下载临时文件改为固定的 `%TEMP%\\ShutdownTimerUpdate\\update_partial.zip`（另有 `.size` 记录期望大小）\n  - 失败后不再删除已下载的部分文件\n  - 下次对同一文件请求带 `Range: bytes=N-`：服务器回 206 就接着写；回 200 则从头开始\n  - 下载完校验总大小；哈希校验失败仍会删掉文件重新下载\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.21-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.21-win-x64.zip`\n- SHA-256：`945a1ea2d317bbb791db15c47484d3652cc5cc4184f0478990d67c4d00e43625`\n",
-      "released_at": "2026-12-27T02:45:52Z"
+      "latest_release_tag": "v1.3.0.22-Edu",
+      "latest_release_name": "ShutdownTimer-Edu v1.3.0.22 · 条件触发：空闲自动关机",
+      "release_notes": "<!-- SHA256: d7a4916fb22409f05d2e274cf6b231c0025612bdc5e62200f19d23c868de7503 -->\n\n## 本版变更（v1.3.0.22-Edu）\n\n### 条件触发 · 空闲自动关机\n- 「自动化」页新增 **条件触发** 卡片：**空闲超过 N 分钟后自动关机**（0 = 关闭，最大 1440 分钟）\n- 空闲时长用 `GetLastInputInfo`（鼠标 / 键盘最后输入时间）计算\n- `ShutdownScheduler.Tick` 每次检查：空闲达到阈值 → 发通知「已空闲 N 分钟，即将自动关机。」→ 执行关机（同一分钟只触发一次）\n- `AppConfig` 新增 `IdleShutdownMinutes`\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.22-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.22-win-x64.zip`\n- SHA-256：`d7a4916fb22409f05d2e274cf6b231c0025612bdc5e62200f19d23c868de7503`\n",
+      "released_at": "2026-12-27T03:12:57Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Custom",
@@ -41,10 +41,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Custom",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:57:03Z",
-      "latest_release_tag": "v1.3.0.21-Custom",
-      "latest_release_name": "ShutdownTimer-Custom v1.3.0.21 · 更新下载控制：暂停/继续、限速、断点续传",
-      "release_notes": "<!-- SHA256: 19df8b52f71bfcc72c19ba0caf3dce88096fd070766004de72fc0bd081d4bad9 -->\n\n## 本版变更（v1.3.0.21-Custom）\n\n### 更新下载控制：暂停 / 继续 / 限速 / 断点续传\n- 下载更新时出现控制条：**「暂停 / 继续」按钮** + **「限速（KB/s，0=不限）」** NumberBox\n- 暂停：读取循环停在 `_pauseGate`（不消耗带宽，可被取消）\n- 限速：按「累计字节应耗时 vs 已耗时」比较做延迟（0 = 不限速）\n- 断点续传：下载临时文件改为固定的 `%TEMP%\\ShutdownTimerUpdate\\update_partial.zip`（另有 `.size` 记录期望大小）\n  - 失败后不再删除已下载的部分文件\n  - 下次对同一文件请求带 `Range: bytes=N-`：服务器回 206 就接着写；回 200 则从头开始\n  - 下载完校验总大小；哈希校验失败仍会删掉文件重新下载\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.21-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.21-win-x64.zip`\n- SHA-256：`19df8b52f71bfcc72c19ba0caf3dce88096fd070766004de72fc0bd081d4bad9`\n",
-      "released_at": "2026-12-27T02:51:31Z"
+      "latest_release_tag": "v1.3.0.22-Custom",
+      "latest_release_name": "ShutdownTimer-Custom v1.3.0.22 · 条件触发：空闲自动关机",
+      "release_notes": "<!-- SHA256: d4d16b1a3304733d2abafa3f749a26afc64cc23ba083b9add2508e3f8b2ed7ca -->\n\n## 本版变更（v1.3.0.22-Custom）\n\n### 条件触发 · 空闲自动关机\n- 「自动化」页新增 **条件触发** 卡片：**空闲超过 N 分钟后自动关机**（0 = 关闭，最大 1440 分钟）\n- 空闲时长用 `GetLastInputInfo`（鼠标 / 键盘最后输入时间）计算\n- `ShutdownScheduler.Tick` 每次检查：空闲达到阈值 → 发通知「已空闲 N 分钟，即将自动关机。」→ 执行关机（同一分钟只触发一次）\n- `AppConfig` 新增 `IdleShutdownMinutes`\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.22-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.22-win-x64.zip`\n- SHA-256：`d4d16b1a3304733d2abafa3f749a26afc64cc23ba083b9add2508e3f8b2ed7ca`\n",
+      "released_at": "2026-12-27T03:17:21Z"
     },
     {
       "full_name": "MEIMAO-A/FolderGuard",
