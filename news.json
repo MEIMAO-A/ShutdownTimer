@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:39:56Z",
+  "updated_at": "2026-12-27T02:07:58Z",
   "repos": [
     {
       "full_name": "MEIMAO-A/ShutdownTimer",
@@ -11,10 +11,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:13Z",
-      "latest_release_tag": "v2.3.0.18",
-      "latest_release_name": "ShutdownTimer v2.3.0.18 · 更新失败自动回滚（启动失败/崩溃）+ 更新历史记录",
-      "release_notes": "<!-- SHA256: 5132f08de782defc195ce6bbdff650e2220d59f07eaedf21ea0da2ac42c3534b -->\n\n## 本版变更（v2.3.0.18）\n\n### 更新失败回滚（增强）\n- 启动新版本失败 → 自动回滚旧文件并记录\n- 启动后 6 秒自检：新版本以非 0 退出码立即退出（崩溃）→ **自动回滚旧文件并重新启动旧版本**\n- 更新器异常 → 自动回滚\n- 失败 / 回滚写入应用目录 `update-history.log`\n\n### 更新历史\n- 更新页「检查更新」旁新增 **「更新历史」** 按钮：显示最近 100 行 `update-history.log`（时间 / 成功·失败 / 版本 / 说明）\n- 更新器每次成功、失败、回滚都会往 `update-history.log` 追加一行\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.18-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.18-win-x64.zip`\n- SHA-256：`5132f08de782defc195ce6bbdff650e2220d59f07eaedf21ea0da2ac42c3534b`\n",
-      "released_at": "2026-12-26T13:18:57Z"
+      "latest_release_tag": "v2.3.0.19",
+      "latest_release_name": "ShutdownTimer v2.3.0.19 · 定时冲突规则 + 摄像头运动检测抓拍",
+      "release_notes": "<!-- SHA256: 8122476e2e2a1b3d59da4d3449eb5e8f78c169ac6dc01860585118f54d9b03aa -->\n\n## 本版变更（v2.3.0.19）\n\n### 定时冲突规则\n- 添加 / 编辑定时：若同一时间 + 同一组星期已存在（无论启用与否）→ 弹窗「定时已存在」，不再重复添加\n- 快捷模板同样检测重复并提示\n\n### 摄像头 · 运动检测抓拍\n- 摄像头页新增「运动抓拍」开关（与定时抓拍同一卡片）\n- 每 0.5 秒把当前帧缩成 32×18 亮度网格与上一帧比较；平均亮度差 ≥ 10 → 保存快照（至少间隔 3 秒）\n- 状态栏显示「检测到画面变化，已保存快照。(Δx.x)」\n- 停止预览自动关闭运动抓拍\n\n## 安装\n\n下载并解压 `ShutdownTimer-v2.3.0.19-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-v2.3.0.19-win-x64.zip`\n- SHA-256：`8122476e2e2a1b3d59da4d3449eb5e8f78c169ac6dc01860585118f54d9b03aa`\n",
+      "released_at": "2026-12-27T01:47:36Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Edu",
@@ -26,10 +26,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Edu",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:56:35Z",
-      "latest_release_tag": "v1.3.0.18-Edu",
-      "latest_release_name": "ShutdownTimer-Edu v1.3.0.18 · 更新失败自动回滚（启动失败/崩溃）+ 更新历史记录",
-      "release_notes": "<!-- SHA256: 06b64eb9b04df3665747588d745c524e7d9c8d7169606b11c802a9a2a25b68ba -->\n\n## 本版变更（v1.3.0.18-Edu）\n\n### 更新失败回滚（增强）\n- 启动新版本失败 → 自动回滚旧文件并记录\n- 启动后 6 秒自检：新版本以非 0 退出码立即退出（崩溃）→ **自动回滚旧文件并重新启动旧版本**\n- 更新器异常 → 自动回滚\n- 失败 / 回滚写入应用目录 `update-history.log`\n\n### 更新历史\n- 更新页「检查更新」旁新增 **「更新历史」** 按钮：显示最近 100 行 `update-history.log`（时间 / 成功·失败 / 版本 / 说明）\n- 更新器每次成功、失败、回滚都会往 `update-history.log` 追加一行\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.18-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.18-win-x64.zip`\n- SHA-256：`06b64eb9b04df3665747588d745c524e7d9c8d7169606b11c802a9a2a25b68ba`\n",
-      "released_at": "2026-12-26T13:24:28Z"
+      "latest_release_tag": "v1.3.0.19-Edu",
+      "latest_release_name": "ShutdownTimer-Edu v1.3.0.19 · 定时冲突规则 + 摄像头运动检测抓拍",
+      "release_notes": "<!-- SHA256: 55b3a3f56dc5ffd0b218bf8a00275e1b83740990fe874d4c0837780b8b149584 -->\n\n## 本版变更（v1.3.0.19-Edu）\n\n### 定时冲突规则\n- 添加 / 编辑定时：若同一时间 + 同一组星期已存在（无论启用与否）→ 弹窗「定时已存在」，不再重复添加\n- 快捷模板同样检测重复并提示\n\n### 摄像头 · 运动检测抓拍\n- 摄像头页新增「运动抓拍」开关（与定时抓拍同一卡片）\n- 每 0.5 秒把当前帧缩成 32×18 亮度网格与上一帧比较；平均亮度差 ≥ 10 → 保存快照（至少间隔 3 秒）\n- 状态栏显示「检测到画面变化，已保存快照。(Δx.x)」\n- 停止预览自动关闭运动抓拍\n\n## 安装\n\n下载并解压 `ShutdownTimer-Edu-v1.3.0.19-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Edu-v1.3.0.19-win-x64.zip`\n- SHA-256：`55b3a3f56dc5ffd0b218bf8a00275e1b83740990fe874d4c0837780b8b149584`\n",
+      "released_at": "2026-12-27T01:52:50Z"
     },
     {
       "full_name": "MEIMAO-A/ShutdownTimer-Custom",
@@ -41,10 +41,10 @@
       "html_url": "https://github.com/MEIMAO-A/ShutdownTimer-Custom",
       "owner_avatar_url": "https://avatars.githubusercontent.com/u/347637475?v=4",
       "updated_at": "2026-12-22T10:57:03Z",
-      "latest_release_tag": "v1.3.0.18-Custom",
-      "latest_release_name": "ShutdownTimer-Custom v1.3.0.18 · 更新失败自动回滚（启动失败/崩溃）+ 更新历史记录",
-      "release_notes": "<!-- SHA256: a7d4103dd80e0ef87c5e9165aaaa2050d7a41073bfc938e22d66e9eeaaf2de29 -->\n\n## 本版变更（v1.3.0.18-Custom）\n\n### 更新失败回滚（增强）\n- 启动新版本失败 → 自动回滚旧文件并记录\n- 启动后 6 秒自检：新版本以非 0 退出码立即退出（崩溃）→ **自动回滚旧文件并重新启动旧版本**\n- 更新器异常 → 自动回滚\n- 失败 / 回滚写入应用目录 `update-history.log`\n\n### 更新历史\n- 更新页「检查更新」旁新增 **「更新历史」** 按钮：显示最近 100 行 `update-history.log`（时间 / 成功·失败 / 版本 / 说明）\n- 更新器每次成功、失败、回滚都会往 `update-history.log` 追加一行\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.18-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.18-win-x64.zip`\n- SHA-256：`a7d4103dd80e0ef87c5e9165aaaa2050d7a41073bfc938e22d66e9eeaaf2de29`\n",
-      "released_at": "2026-12-26T13:29:19Z"
+      "latest_release_tag": "v1.3.0.19-Custom",
+      "latest_release_name": "ShutdownTimer-Custom v1.3.0.19 · 定时冲突规则 + 摄像头运动检测抓拍",
+      "release_notes": "<!-- SHA256: b9680a635d50d9ec75be5944c77e873dee776864bf93929a72c6c993c8e0f411 -->\n\n## 本版变更（v1.3.0.19-Custom）\n\n### 定时冲突规则\n- 添加 / 编辑定时：若同一时间 + 同一组星期已存在（无论启用与否）→ 弹窗「定时已存在」，不再重复添加\n- 快捷模板同样检测重复并提示\n\n### 摄像头 · 运动检测抓拍\n- 摄像头页新增「运动抓拍」开关（与定时抓拍同一卡片）\n- 每 0.5 秒把当前帧缩成 32×18 亮度网格与上一帧比较；平均亮度差 ≥ 10 → 保存快照（至少间隔 3 秒）\n- 状态栏显示「检测到画面变化，已保存快照。(Δx.x)」\n- 停止预览自动关闭运动抓拍\n\n## 安装\n\n下载并解压 `ShutdownTimer-Custom-v1.3.0.19-win-x64.zip` 到任意目录，运行 `ShutdownTimer.exe`（或右键 `install.ps1` →「使用 PowerShell 运行」）。压缩包为 win-x64 自包含发布版，内含 `Updater\\\\ShutdownTimer.Updater.exe`。\n\n- 文件：`ShutdownTimer-Custom-v1.3.0.19-win-x64.zip`\n- SHA-256：`b9680a635d50d9ec75be5944c77e873dee776864bf93929a72c6c993c8e0f411`\n",
+      "released_at": "2026-12-27T01:57:43Z"
     },
     {
       "full_name": "MEIMAO-A/FolderGuard",
